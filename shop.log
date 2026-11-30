@@ -10,3 +10,8 @@
  * Debugger PIN: 521-638-611
 127.0.0.1 - - [06/Nov/2026 14:38:39] "GET / HTTP/1.1" 200 -
 127.0.0.1 - - [06/Nov/2026 14:38:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [06/Nov/2026 16:37:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Nov/2026 18:21:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Nov/2026 19:33:41] "GET / HTTP/1.1" 200 -
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-iuhz7y_b'}
+  warnings.warn(
